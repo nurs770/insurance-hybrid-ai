@@ -1,0 +1,32 @@
+{
+  "model": "RandomForestRegressor",
+  "params": {
+    "n_estimators": 200,
+    "max_depth": 6,
+    "min_samples_leaf": 5
+  },
+  "features": [
+    "age",
+    "bmi",
+    "children",
+    "smoker",
+    "region"
+  ],
+  "excluded_features": [
+    "sex"
+  ],
+  "test_metrics": {
+    "MAE": 2363.8,
+    "RMSE": 4222.2,
+    "R2": 0.903
+  },
+  "n_rows": 1337,
+  "sklearn_version": "1.6.1",
+  "reference": {
+    "age": 39.0,
+    "bmi": 30.4,
+    "children": 1.0,
+    "smoker": "no",
+    "region": "southeast"
+  }
+}
